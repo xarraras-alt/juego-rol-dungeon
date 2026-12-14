@@ -185,7 +185,7 @@ V=Tomar pocion de vida    E=Tomar pocion de energia
 
 ---
 
-### 5. 🔧 Clase Util:
+### 5. 🔧 Clase util.Util:
 Esta clase contendrá TODAS las constantes necesarias para la correcta ejecución del juego.
 
 * **Constantes mínimas mencionadas:**

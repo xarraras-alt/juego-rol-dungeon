@@ -1,8 +1,8 @@
-/**
+package model; /**
  * Modela un dado de de 6 caras
  */
 
-import java.util.Random;
+import util.Util;
 
 public class Dado {
     private int cara;
@@ -10,7 +10,7 @@ public class Dado {
     public final int NUM_CARAS;
 
     /**
-     * Constructor de la clase Dado
+     * Constructor de la clase model.Dado
      */
     public Dado() {
         cara = 1;
