@@ -12,6 +12,9 @@ public class Util {
     public static final int CRITICO_PROBABILIDAD = 20;
     public static final int PIFIA_PROBABILIDAD = 20;
 
+    public static final int ALTURA_MAPA = 10;
+    public static final int ANCHURA_MAPA = 10;
+
     public static final String	RESET				= "\u001B[0m";
     public static final String	BLACK				= "\u001B[30m";
     public static final String	RED					= "\u001B[31m";

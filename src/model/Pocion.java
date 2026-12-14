@@ -27,6 +27,10 @@ public class Pocion {
         this.tipo = tipo;
     }
 
+    public String getTipo() {
+        return tipo;
+    }
+
     public void respawn(int fila, int columna) {
 
     }
