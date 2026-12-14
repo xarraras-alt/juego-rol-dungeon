@@ -1,5 +1,7 @@
 package app;
 
+import util.Util;
+
 import java.util.Scanner;
 
 public class Main {
@@ -39,7 +41,7 @@ public class Main {
 
     public static void otro(){
         System.out.println("-----------------------------------------------------------");
-        System.out.println("|  "+ Ansi.BLUE+"VIDA: "+ Ansi.BLACK+"123  "+MAGENTA+"ENERGIA: "+ Ansi.BLACK+"16  "+ Ansi.RED+"POC. VIDA: "+ Ansi.BLACK+"2  "+ Ansi.GREEN+"POC. ENERGIA: "+ Ansi.BLACK+"5  |");
+        System.out.println("|  "+ Util.BLUE+"VIDA: "+ Util.BLACK+"123  "+MAGENTA+"ENERGIA: "+ Util.BLACK+"16  "+ Util.RED+"POC. VIDA: "+ Util.BLACK+"2  "+ Util.GREEN+"POC. ENERGIA: "+ Util.BLACK+"5  |");
         System.out.println("-----------------------------------------------------------");
         System.out.println("---------------------------------------------------------------------------------");
         System.out.println("| "+ROJO+"E"+RESET+" |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | "+VERDE+"P"+RESET+" |   |   |   |");
